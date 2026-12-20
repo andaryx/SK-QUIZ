@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Peter Sagan sa preslávil  cyklistikov";
+            vysledokElement.textContent = "Správna odpoveď! Španielska inkvizícia pôsobila dlho po konci stredoveku a definitívne ju zrušili v roku 1834.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 

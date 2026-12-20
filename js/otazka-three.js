@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Štefan Banič vynašiel padák";
+            vysledokElement.textContent = "Správna odpoveď! Mária Terézia zrušila tortúru v Uhorsku nariadením z 22. marca 1776.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 

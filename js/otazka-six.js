@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Milan Rastislav Štefánik bol politik, vedec a generál";
+            vysledokElement.textContent = "Správna odpoveď! Navonok tak vyhovovalo cirkevným pravidlám, ktoré zakazovali trvalé zmrzačenie.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 

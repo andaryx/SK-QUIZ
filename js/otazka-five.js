@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Inkvizícia bola pôvodne súdny vyšetrovací systém rímskokatolíckej cirkvi.";
+            vysledokElement.textContent = "Palečnice sa nasadzovali na palce a postupným uťahovaním skrutky drvili tkanivo a kosti.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 

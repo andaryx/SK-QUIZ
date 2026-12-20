@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Pavol Dobšinský zbieral a zapisoval slovenské ľudové rozprávky";
+            vysledokElement.textContent = "Správna odpoveď! Ide o popravu, pri ktorej kat rozdrvil kosti a odsúdený umieral vpletený do kolesa.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 

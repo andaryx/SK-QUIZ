@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Ivan Bella  bol prvý slovenský kozmonaut.";
+            vysledokElement.textContent = "Správna odpoveď! Inocent IV. vydal v roku 1252 bulu Ad extirpanda, ktorá oficiálne povolila tortúru.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 
