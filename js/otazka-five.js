@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "";
+            vysledokElement.textContent = "Inkvizícia bola pôvodne súdny vyšetrovací systém rímskokatolíckej cirkvi.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 
