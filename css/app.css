@@ -4,10 +4,10 @@ body {
   align-items: center;     /* Vycentrovanie zvislo (ak má body výšku) */
   min-height: 100vh;       /* Aby bola stránka vysoká aspoň ako okno prehliadača */
   margin: 0;
-  background-color: rgb(139, 208, 214);
   color: rgb(65, 25, 25);
   font-size: larger;
   font-family: sans-serif;
+  background: linear-gradient(to right, rgb(172, 172, 172), rgb(63, 156, 164));
 }
 
 strong{
