@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         else {
             vysledokElement.textContent = "Zlá odpoveď! Skús to znova.";
-            vysledokElement.style.color = "red"; // Červená pre chybu
+            vysledokElement.style.color = "#fc0303"; // Červená pre chybu
         }
     });
 });
