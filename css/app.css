@@ -7,11 +7,12 @@ body {
   color: rgb(65, 25, 25);
   font-size: larger;
   font-family: sans-serif;
-  background: linear-gradient(to right, rgb(172, 172, 172), rgb(63, 156, 164));
+ background: radial-gradient(#e66465, #9198e5);
 }
 
 strong{
     color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 
