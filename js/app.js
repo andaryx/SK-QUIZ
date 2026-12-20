@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Pavol Országh Hviezdoslav je autorom Hájnikovej ženy.";
+            vysledokElement.textContent = "Výsluchy pomocou mučenia prebiehali spravidla v utajení, nie ako platené predstavenie.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 
