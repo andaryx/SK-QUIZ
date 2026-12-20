@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Správna odpoveď! Ľudovít Štúr  kodifikoval spisovnú slovenčinu";
+            vysledokElement.textContent = "";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 

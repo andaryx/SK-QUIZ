@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
        
         if (jeSpravne) {
-            vysledokElement.textContent = "Výsluchy pomocou mučenia prebiehali spravidla v utajení, nie ako platené predstavenie.";
+            vysledokElement.textContent = "Vtedajšie právo považovalo priznanie za 'kráľovnú všetkých dôkazov', preto mučenie slúžilo najmä na jeho získanie.";
             vysledokElement.style.color = "#108702"; // Zelená pre úspech
         } 
 
